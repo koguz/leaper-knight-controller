@@ -57,7 +57,8 @@ The chromosomes are simple text files. The format starts with a simple header fo
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Source code: MIT, see [LICENSE](LICENSE).
+Chromosome text files: CC-BY-4.0
 
 ## Citation
 
