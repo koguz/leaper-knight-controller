@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Board-Size-Agnostic Leaper Tours: source code, seeds and trained controllers",
+  "description": "<p>Source code, per-run seeds, reproduction scripts and all trained chromosomes for a genetic algorithm that evolves board-size-agnostic finite-state controllers for the knight and the compound leaper H = {0,3} + {2,2}. Controllers observe only which of their eight moves are legal, are trained on boards N = 5..20 and are tested from every starting square on N = 21..100.</p><p>The source code is licensed under the MIT License and the data (chromosomes, results and seeds) under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</p><p>If you use this software or its data, please cite the accompanying paper: K. Oğuz, Board-Size-Agnostic Leaper Tours: Evolving Finite-State Controllers for the Knight and a Compound Leaper (submitted to the Journal of Advanced Research in Natural and Applied Sciences).</p>",
+  "creators": [
+    {
+      "name": "Oğuz, Kaya",
+      "affiliation": "Department of Computer Engineering, Izmir University of Economics, Izmir, Türkiye",
+      "orcid": "0000-0002-1860-9127"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "genetic algorithms",
+    "finite-state controllers",
+    "leaper tours",
+    "knight's tour",
+    "generalization"
+  ],
+  "language": "eng"
+}
