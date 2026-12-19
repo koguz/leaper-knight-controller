@@ -10,6 +10,7 @@ authors:
 license:
   - MIT
   - CC-BY-4.0
+doi: 10.5281/zenodo.25413537
 keywords:
   - genetic algorithms
   - finite-state controllers
