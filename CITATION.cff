@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or its data, please cite the paper below."
+title: "Board-Size-Agnostic Leaper Tours: source code, seeds and trained controllers"
+type: software
+authors:
+  - family-names: "Oğuz"
+    given-names: "Kaya"
+    orcid: "https://orcid.org/0000-0002-1860-9127"
+    affiliation: "Department of Computer Engineering, Izmir University of Economics, Izmir, Türkiye"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - genetic algorithms
+  - finite-state controllers
+  - leaper tours
+  - knight's tour
+  - generalization
+abstract: >-
+  Source code, per-run seeds, reproduction scripts and all trained
+  chromosomes for a genetic algorithm that evolves board-size-agnostic
+  finite-state controllers for the knight and the compound leaper
+  H = {0,3} + {2,2}. Controllers observe only which of their eight moves are
+  legal, are trained on boards N = 5..20 and are tested from every starting
+  square on N = 21..100.
+preferred-citation:
+  type: article
+  title: "Board-Size-Agnostic Leaper Tours: Evolving Finite-State Controllers for the Knight and a Compound Leaper"
+  authors:
+    - family-names: "Oğuz"
+      given-names: "Kaya"
+      orcid: "https://orcid.org/0000-0002-1860-9127"
+  status: submitted
