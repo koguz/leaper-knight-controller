@@ -26,12 +26,13 @@ These C programs are driven by bash scripts. They also need some seeds to be rep
 
 The seeds directory contains all the seeds for all the runs in the paper. There is a main_matrix.sh file provided in the reproduce directory that runs the seeds to reproduce the main matrix results. It has a `run_batch` function that runs the `run_rawmask_experiments.sh` file. To list the seeds here on the README file, here is that part: 
 
-`bash 
+``` 
 run_batch "1"   198288159
 run_batch "2"   899038054
 run_batch "4 8" 674345591
 run_batch "16"  706343463
-`
+```
+
 A single run can also be retrained directly, if needed, instead of running the 34 hour job. 
 
     ./rawmask_ga 500 1000 2 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20 knight warnsdorf 899038120
