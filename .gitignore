@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Compiled binaries (built by `make`)
+rawmask_ga
+rawmask_replay
+rawmask_peel
+rawmask_warnsdorff_agree
+canonical_ga
+canonical_replay
+warnsdorff
+warnsdorff_open
+warnsdorff_open_base
+warnsdorff_open_low
+*.o
