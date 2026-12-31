@@ -23,7 +23,8 @@ abstract: >-
   finite-state controllers for the knight and the compound leaper
   H = {0,3} + {2,2}. Controllers observe only which of their eight moves are
   legal, are trained on boards N = 5..20 and are tested from every starting
-  square on N = 21..100.
+  square on N = 21..100. The source code is licensed under MIT and the data
+  under CC BY 4.0.
 preferred-citation:
   type: article
   title: "Board-Size-Agnostic Leaper Tours: Evolving Finite-State Controllers for the Knight and a Compound Leaper"
@@ -31,4 +32,12 @@ preferred-citation:
     - family-names: "Oğuz"
       given-names: "Kaya"
       orcid: "https://orcid.org/0000-0002-1860-9127"
-  status: submitted
+      affiliation: "Department of Computer Engineering, Izmir University of Economics, Izmir, Türkiye"
+  journal: "Journal of Advanced Research in Natural and Applied Sciences"
+  volume: 12
+  issue: 4
+  start: 456
+  end: 477
+  year: 2026
+  doi: 10.28979/jarnas.1996377
+  url: "https://doi.org/10.28979/jarnas.1996377"
